@@ -1,6 +1,6 @@
 # flutterprofile
 
-A new Flutter project.
+Navigasi Flutter Project Dan UTS Project
 
 ## Getting Started
 
